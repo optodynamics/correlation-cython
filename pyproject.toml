@@ -1,0 +1,7 @@
+[build-system]
+requires = ["setuptools", "wheel", "Cython"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "correlation-cython"
+version = "0.1.0"
